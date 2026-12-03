@@ -1,0 +1,5 @@
+9f263a84a900d263a79cc276e6a1c363d0092f43a501a220c444221ed68effbe  NexusGraphPro-source.zip
+de34554c1648674a51eb118a7bd4fd523d47c7f8c02c67b3f5a830acb8bcaddd  Package/NexusGraphPro_2.0.0.0_x64.msix
+59691637b7c6130d90214230a599f901cd0e0ac4706664e23b99f2d6b670c9d7  Local-test/NexusGraphPro_2.0.0.0_x64_sideload.msix
+f42198f8f53764437ca7230954f74c0ed9bde83703b56ae7896e756ca2a50329  Local-test/NexusGraphPro_test.cer
+04e753312d2326b85008ea689b0eb1e685bc2e691adb75a995d79fe79f5d7eff  Portable/NexusGraphPro-2.0.0-portable-x64.zip

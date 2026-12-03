@@ -1,0 +1,5 @@
+NexusGraph Pro makes a searchable library from the project folders and files you choose. Search English or Arabic text and follow a result back to its document and location.
+
+Use Contradiction Radar to compare a draft or pasted passage with figures found in your library. Review the two passages, units and source locations before deciding whether a difference matters. Export findings as HTML, Markdown or CSV. Metrics brings repeated measurements together, and the Knowledge Map connects documents through shared topics.
+
+The library reads PDF files with selectable text, DOCX, XLSX, PPTX, Markdown, TXT and CSV. Image-only scans require a separate OCR tool. Search and comparison run on your computer. Try the included sample library in English or Arabic.
