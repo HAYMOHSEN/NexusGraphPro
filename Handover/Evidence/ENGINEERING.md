@@ -25,3 +25,5 @@ Store image verification decoded 134 supplied or refreshed images and checked th
 The packaged smoke test unpacks the actual MSIX with MakeAppx, launches its executable and parser helper under an isolated profile, opens a library in a mixed-script path, checks all seven supported sample formats are indexed, launches a second instance, closes normally, relaunches and checks the input hashes. It does not simulate Store acquisition. See the package-specific logs for actual results.
 
 No speed, hardware accessibility or clean-install claims are inferred from these tests. The target floor is x64 Windows 10 1809. The observed environment was x64 Windows 11 build 26200, CPython 3.12.10, PySide6 6.12.1 and PyInstaller 6.22.3 with SDK 10.0.28000.0.
+
+The [3 December clean Windows test](CLEAN-WINDOWS.md) records the signed MSIX deployment attempt and the guest WACK installer result.
