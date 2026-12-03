@@ -1,0 +1,10 @@
+# Runtime dependencies of NexusGraph Pro (tested versions in brackets)
+PySide6>=6.7,<6.13          # [6.12.0] Qt 6 user interface (LGPL-3.0)
+numpy>=1.26,<3              # [2.5.3] knowledge-map layout
+pypdf>=5.0,<7               # [6.17.0] PDF text extraction (recent versions fix known infinite-loop PDFs)
+python-docx>=1.1,<2         # [1.2.0]
+openpyxl>=3.1,<4            # [3.1.5]
+python-pptx>=1.0,<2         # [1.0.2]
+watchdog>=4.0,<7            # [6.0.0] live folder updates
+pypdfium2>=4.30,<6          # [5.14.0] logical-order Arabic text from PDFs (Apache-2.0 / BSD-3)
+defusedxml>=0.7             # hardens openpyxl against XML entity attacks

@@ -1,0 +1,12 @@
+Project meeting notes — March
+=============================
+
+Attendees: project team, finance, operations.
+
+Maintenance margin: 13.5% (to be confirmed by finance)
+Electrolyzer capacity = 5000 kW, unchanged.
+Hydrogen output: 600 t/yr in the first operating year.
+
+Action items
+- Operations to update the water storage plan.
+- Finance to reconcile the maintenance margin with the approved budget.
