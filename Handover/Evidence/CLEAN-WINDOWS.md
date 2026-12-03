@@ -1,27 +1,38 @@
-# Clean Windows validation, 3 December 2026
+# Clean Windows validation
 
-**Store readiness remains blocked.** This run reached the Windows desktop and exercised signed package deployment. Application acceptance and certification remain pending.
+## 4 December 2026 result
 
-## Clean Windows VM
+**The signed MSIX installed and launched as a standard user. The final elevated Windows App Certification Kit (WACK) report returned WARNING.** It recorded 22 passes, one optional failure and one warning across 24 checks. No required check failed. Partner Center certification is still pending.
 
-Windows 11 Enterprise Evaluation x64 booted from a new virtual disk with networking disconnected. The desktop displayed build 26100 and an expired evaluation license. The test used a standard local user and a read-only virtual DVD. No Python, Qt, development SDK or preinstalled NexusGraph package was needed to reach the deployment attempt.
+### Windows activation and standard-user test
 
-The signed test package was `NexusGraphPro_2.0.0.0_x64_sideload.msix`, SHA-256 `59691637b7c6130d90214230a599f901cd0e0ac4706664e23b99f2d6b670c9d7`. The unsigned Store candidate had SHA-256 `de34554c1648674a51eb118a7bd4fd523d47c7f8c02c67b3f5a830acb8bcaddd`. The release payload comparison matched all 347 application files.
+- Windows 11 Enterprise Evaluation x64 reported build 26300 and Windows licensing status 1 (licensed). The administrator preflight succeeded. The guest was disconnected from the network for the package and WACK tests.
+- The test administrator imported the matching public certificate into the guest’s LocalMachine/TrustedPeople store. Its thumbprint was `11288B6E4F2EB93F236505812685B281EF46DC05`. The signed MSIX SHA-256 was `59691637b7c6130d90214230a599f901cd0e0ac4706664e23b99f2d6b670c9d7`.
+- Before the kit was installed, the dedicated non-administrator account `NexusReader` installed the MSIX with `Add-AppxPackage`. Windows registered `Jotech.NexusGraphPro_2.0.0.0_x64__7ftfft0yzbp2p` with status `Ok`.
+- The first probe received access denied when it tried to start the executable directly from its installation directory. On NexusReader’s own desktop, the registered Start entry `Jotech.NexusGraphPro_7ftfft0yzbp2p!NexusGraphPro` opened a responding **NexusGraph Pro** window owned by NexusReader. The sample library indexed seven documents, 18 passages and 45 numeric facts offline. The app reported zero files needing attention. [Standard-user sample library](standard-user-samples.png)
 
-`Add-AppxPackage` returned `0x800B0109`. Windows reported that the package signature chained to an untrusted root. The QA account was outside the local Administrators group, and its only member, the built-in Administrator, was disabled. Machine-wide trust for the supplied public test certificate therefore remained unset. The run ended before application launch, indexing, export, restart or uninstall. The package still needs a successful trusted installation from a standard user. [Deployment console capture](clean-deployment.png)
+### Elevated WACK
 
-## Windows App Certification Kit
+Both full command-line runs used WACK 10.0.28000.2957 against the same signed package. Both processes exited with code 0. The verdicts below are from the XML.
 
-The offline Windows App Certification Kit 10.1.28000.2957 Native Components MSI returned Windows Installer exit code 1603. This code is generic. No more specific installer cause was verified. The guest never reached the package certification tests and produced no WACK XML. An earlier development-host attempt also required elevation. [Guest installer console capture](clean-wack-installer.png)
+| Guest configuration | XML verdict | Pass | Fail | Warning |
+| --- | --- | ---: | ---: | ---: |
+| Four WACK components installed | FAIL | 16 | 7 | 1 |
+| Matching Windows SDK Store Apps, Contracts and Metadata components added | **WARNING** | **22** | **1** | **1** |
 
-## Remaining submission work
+The first run could not initialize the Windows Runtime metadata validator. The kit reported a missing platform metadata directory for six checks. After installing the matching SDK components and verifying that the versioned Windows.winmd existed, all six passed on the unchanged MSIX.
 
-Use a clean, valid Windows installation with an enabled administrator to import the supplied public certificate into LocalMachine/TrustedPeople. Install and launch the exact signed package from a standard account, complete the acceptance checks, then run WACK in an elevated interactive session and review its XML. The current results establish neither a certification pass nor a package certification failure. [Acceptance procedure](../BUILD-AND-TEST.md)
+| Remaining finding | XML result | Follow-up before submission |
+| --- | --- | --- |
+| Blocked executables | FAIL, optional | Review the 37 static findings. WACK lists process-launch API imports and string matches in the app executable, bundled runtimes and resources. The scan does not establish that the app ran the named commands. Document intended process launches and investigate unexpected references. |
+| High-DPI awareness | WARNING, non-optional | WACK did not detect a PerMonitorV2 declaration or a recognized DPI-awareness call in NexusGraphPro.exe. Review the frozen executable’s manifest and validate the packaged UI across monitors. |
 
-The owner still needs to confirm a reachable public privacy URL and support contact, review third-party notices and corresponding-source delivery, and complete the reserved display name, version availability and commercial settings in Partner Center. The declared Windows 10 1809 minimum, Narrator, and upgrade from a prior release where applicable remain outside the verified coverage.
+The per-test extract preserves all 48 test results, optional flags and messages from the two XML files. The original XML files remain local. The final XML SHA-256 is `fbfc02033f10067ae754caac27b85b86401da3e1e6ab6464dcc3c0f90a2c6f73`. [WACK result extract](WACK-results.json)
 
-## Fresh Microsoft evaluation retry
+### Remaining coverage and owner decisions
 
-A separate Windows 11 Enterprise Evaluation x64 guest reached interactive first-run setup on 3 December 2026. The successful installation used a blank 80 GiB virtual disk, UEFI Secure Boot and a virtual TPM 2.0. Windows Setup reported build 26300.9457 on this media. On the successful disk, both Post SysPrep and WinDeploy returned success and Windows displayed its region selector after the requested reboot. The first installation attempt on a different blank disk stopped during first boot.
+Windows 10 1809, upgrade from a prior release where applicable, uninstall retention, Narrator and cross-monitor behavior remain unverified. Confirm the public privacy URL and support contact, review third-party notices and corresponding-source delivery, and complete the reserved name, version and commercial settings in Partner Center. [Submission checklist](../START_HERE.md)
 
-Windows account setup and activation are pending. Guest administrator access, certificate import, standard-user signed installation and launch, and elevated WACK all await verification. No new certification XML exists. The signed MSIX was rehashed on the host and matches the digest above. Release binaries remain local.
+## Earlier attempt on 3 December 2026
+
+The initial VM rejected the signed MSIX with `0x800B0109` before the test certificate was trusted. Its evaluation license showed as expired, and it had no enabled administrator. The kit’s Native Components MSI returned `1603` and generated no certification XML. A separate blank-disk installation subsequently reached Windows first-run setup and was used for the 4 December run. [Initial deployment](clean-deployment.png) and [initial kit installation](clean-wack-installer.png)

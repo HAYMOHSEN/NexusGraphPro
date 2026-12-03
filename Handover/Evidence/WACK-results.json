@@ -1,0 +1,469 @@
+{
+  "signedMsixSha256": "59691637b7c6130d90214230a599f901cd0e0ac4706664e23b99f2d6b670c9d7",
+  "runs": [
+    {
+      "run": "Kit components only",
+      "rawXmlSha256": "29e3474951962d4c224c26ef0766b3f68fa0c40faecd5775481032db40933e8c",
+      "kitVersion": "10.0.28000.2957",
+      "package": "Jotech.NexusGraphPro",
+      "packageVersion": "2.0.0.0",
+      "overall": "FAIL",
+      "partialRun": false,
+      "tests": [
+        {
+          "requirement": "Digitally signed file test",
+          "test": "Install signed driver and executable files",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "User account control (UAC) test",
+          "test": "User account control run level",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "Application count",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "App manifest",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "File association verbs",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "Registry checks",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "Enterprise Features",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "Resource Packages",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows security features test",
+          "test": "Banned file analyzer",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows security features test",
+          "test": "Private code signing",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "App manifest resources tests",
+          "test": "App resources",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "App manifest resources tests",
+          "test": "Branding",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Debug configuration test",
+          "test": "Debug configuration",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "App Capabilities test",
+          "test": "Special use capabilities",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "ExclusiveTo attribute",
+          "optional": false,
+          "result": "FAIL",
+          "messages": [
+            "The platform metadata directory  does not exist or is not a directory.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' failed.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' returned 'false'."
+          ]
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "Type location",
+          "optional": false,
+          "result": "FAIL",
+          "messages": [
+            "The platform metadata directory  does not exist or is not a directory.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' failed.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' returned 'false'."
+          ]
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "Type name case-sensitivity",
+          "optional": false,
+          "result": "FAIL",
+          "messages": [
+            "The platform metadata directory  does not exist or is not a directory.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' failed.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' returned 'false'."
+          ]
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "Type name correctness",
+          "optional": false,
+          "result": "FAIL",
+          "messages": [
+            "The platform metadata directory  does not exist or is not a directory.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' failed.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' returned 'false'."
+          ]
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "General metadata correctness",
+          "optional": true,
+          "result": "FAIL",
+          "messages": [
+            "The platform metadata directory  does not exist or is not a directory.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' failed.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' returned 'false'."
+          ]
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "Properties",
+          "optional": false,
+          "result": "FAIL",
+          "messages": [
+            "The platform metadata directory  does not exist or is not a directory.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' failed.",
+            "Setup fixture 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator::SetupMetadataValidator' for the scope 'Microsoft::Windows::SoftwareLogo::Tests::MetadataValidation::MetadataValidator' returned 'false'."
+          ]
+        },
+        {
+          "requirement": "Package sanity test",
+          "test": "Archive files usage",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package sanity test",
+          "test": "Blocked executables",
+          "optional": true,
+          "result": "FAIL",
+          "messages": [
+            "File NexusGraphPro\\_internal\\PySide6\\plugins\\platforms\\qdirect2d.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\plugins\\platforms\\qdirect2d.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+            "File NexusGraphPro\\_internal\\python312.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\python312.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+            "File NexusGraphPro\\NexusGraphPro.exe contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\Qt6Core.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\Qt6Core.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteExW",
+            "File NexusGraphPro\\_internal\\PySide6\\opengl32sw.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\plugins\\platforms\\qwindows.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\plugins\\platforms\\qwindows.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+            "File NexusGraphPro.exe contains a blocked executable reference to \"dnx\".",
+            "File NexusGraphPro.exe contains a blocked executable reference to \"ReG\".",
+            "File NexusGraphPro.exe contains a blocked executable reference to \"cdB\".",
+            "File NexusGraphPro.exe contains a blocked executable reference to \"cmD\".",
+            "File libcrypto-3.dll contains a blocked executable reference to \"cmd\".",
+            "File libssl-3.dll contains a blocked executable reference to \"cmd\".",
+            "File python312.dll contains a blocked executable reference to \"cSI\".",
+            "File python312.dll contains a blocked executable reference to \"cmd\".",
+            "File unicodedata.pyd contains a blocked executable reference to \"CSI\".",
+            "File unicodedata.pyd contains a blocked executable reference to \"BASH\".",
+            "File _socket.pyd contains a blocked executable reference to \"cmd\".",
+            "File etree.cp312-win_amd64.pyd contains a blocked executable reference to \"reg\".",
+            "File etree.cp312-win_amd64.pyd contains a blocked executable reference to \"cMd\".",
+            "File objectify.cp312-win_amd64.pyd contains a blocked executable reference to \"reg\".",
+            "File objectify.cp312-win_amd64.pyd contains a blocked executable reference to \"cMd\".",
+            "File bit_generator.cp312-win_amd64.pyd contains a blocked executable reference to \"reg\".",
+            "File default.pptx contains a blocked executable reference to \"cdB\".",
+            "File pdfium.dll contains a blocked executable reference to \"REG\".",
+            "File pdfium.dll contains a blocked executable reference to \"CDB\".",
+            "File opengl32sw.dll contains a blocked executable reference to \"CSI\".",
+            "File opengl32sw.dll contains a blocked executable reference to \"Reg\".",
+            "File Qt6Core.dll contains a blocked executable reference to \"reG\".",
+            "File Qt6Gui.dll contains a blocked executable reference to \"CdB\".",
+            "File Qt6Gui.dll contains a blocked executable reference to \"reg\".",
+            "File Qt6Gui.dll contains a blocked executable reference to \"CMD\".",
+            "File Qt6Gui.dll contains a blocked executable reference to \"CSI\".",
+            "File qtbase_sv.qm contains a blocked executable reference to \"reg\"."
+          ]
+        },
+        {
+          "requirement": "Package sanity test",
+          "test": "Platform appropriate files",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "High-DPI support",
+          "test": "DPIAwarenessValidation",
+          "optional": false,
+          "result": "WARNING",
+          "messages": [
+            "File NexusGraphPro\\NexusGraphPro.exe neither has PerMonitorV2 manifested in the manifest nor calls into DPI Awareness APIs for ex: user32!SetProcessDpiAwarenessContext or user32!SetThreadDpiAwarenessContext.",
+            "The app Jotech.NexusGraphPro_2.0.0.0_x64__7ftfft0yzbp2p is not DPI Aware."
+          ]
+        }
+      ]
+    },
+    {
+      "run": "After SDK metadata installation",
+      "rawXmlSha256": "fbfc02033f10067ae754caac27b85b86401da3e1e6ab6464dcc3c0f90a2c6f73",
+      "kitVersion": "10.0.28000.2957",
+      "package": "Jotech.NexusGraphPro",
+      "packageVersion": "2.0.0.0",
+      "overall": "WARNING",
+      "partialRun": false,
+      "tests": [
+        {
+          "requirement": "Digitally signed file test",
+          "test": "Install signed driver and executable files",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "User account control (UAC) test",
+          "test": "User account control run level",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "Application count",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "App manifest",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "File association verbs",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "Registry checks",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "Enterprise Features",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package compliance test",
+          "test": "Resource Packages",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows security features test",
+          "test": "Banned file analyzer",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows security features test",
+          "test": "Private code signing",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "App manifest resources tests",
+          "test": "App resources",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "App manifest resources tests",
+          "test": "Branding",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Debug configuration test",
+          "test": "Debug configuration",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "App Capabilities test",
+          "test": "Special use capabilities",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "ExclusiveTo attribute",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "Type location",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "Type name case-sensitivity",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "Type name correctness",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "General metadata correctness",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Windows Runtime metadata validation",
+          "test": "Properties",
+          "optional": false,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package sanity test",
+          "test": "Archive files usage",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "Package sanity test",
+          "test": "Blocked executables",
+          "optional": true,
+          "result": "FAIL",
+          "messages": [
+            "File NexusGraphPro\\_internal\\PySide6\\plugins\\platforms\\qdirect2d.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\plugins\\platforms\\qdirect2d.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+            "File NexusGraphPro\\_internal\\python312.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\python312.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+            "File NexusGraphPro\\NexusGraphPro.exe contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\Qt6Core.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\Qt6Core.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteExW",
+            "File NexusGraphPro\\_internal\\PySide6\\opengl32sw.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\plugins\\platforms\\qwindows.dll contains a reference to a \"Launch Process\" related API kernel32.dll!CreateProcessW",
+            "File NexusGraphPro\\_internal\\PySide6\\plugins\\platforms\\qwindows.dll contains a reference to a \"Launch Process\" related API shell32.dll!ShellExecuteW",
+            "File NexusGraphPro.exe contains a blocked executable reference to \"dnx\".",
+            "File NexusGraphPro.exe contains a blocked executable reference to \"ReG\".",
+            "File NexusGraphPro.exe contains a blocked executable reference to \"cdB\".",
+            "File NexusGraphPro.exe contains a blocked executable reference to \"cmD\".",
+            "File libcrypto-3.dll contains a blocked executable reference to \"cmd\".",
+            "File libssl-3.dll contains a blocked executable reference to \"cmd\".",
+            "File python312.dll contains a blocked executable reference to \"cSI\".",
+            "File python312.dll contains a blocked executable reference to \"cmd\".",
+            "File unicodedata.pyd contains a blocked executable reference to \"CSI\".",
+            "File unicodedata.pyd contains a blocked executable reference to \"BASH\".",
+            "File _socket.pyd contains a blocked executable reference to \"cmd\".",
+            "File etree.cp312-win_amd64.pyd contains a blocked executable reference to \"reg\".",
+            "File etree.cp312-win_amd64.pyd contains a blocked executable reference to \"cMd\".",
+            "File objectify.cp312-win_amd64.pyd contains a blocked executable reference to \"reg\".",
+            "File objectify.cp312-win_amd64.pyd contains a blocked executable reference to \"cMd\".",
+            "File bit_generator.cp312-win_amd64.pyd contains a blocked executable reference to \"reg\".",
+            "File default.pptx contains a blocked executable reference to \"cdB\".",
+            "File pdfium.dll contains a blocked executable reference to \"REG\".",
+            "File pdfium.dll contains a blocked executable reference to \"CDB\".",
+            "File opengl32sw.dll contains a blocked executable reference to \"CSI\".",
+            "File opengl32sw.dll contains a blocked executable reference to \"Reg\".",
+            "File Qt6Core.dll contains a blocked executable reference to \"reG\".",
+            "File Qt6Gui.dll contains a blocked executable reference to \"CdB\".",
+            "File Qt6Gui.dll contains a blocked executable reference to \"reg\".",
+            "File Qt6Gui.dll contains a blocked executable reference to \"CMD\".",
+            "File Qt6Gui.dll contains a blocked executable reference to \"CSI\".",
+            "File qtbase_sv.qm contains a blocked executable reference to \"reg\"."
+          ]
+        },
+        {
+          "requirement": "Package sanity test",
+          "test": "Platform appropriate files",
+          "optional": true,
+          "result": "PASS",
+          "messages": []
+        },
+        {
+          "requirement": "High-DPI support",
+          "test": "DPIAwarenessValidation",
+          "optional": false,
+          "result": "WARNING",
+          "messages": [
+            "File NexusGraphPro\\NexusGraphPro.exe neither has PerMonitorV2 manifested in the manifest nor calls into DPI Awareness APIs for ex: user32!SetProcessDpiAwarenessContext or user32!SetThreadDpiAwarenessContext.",
+            "The app Jotech.NexusGraphPro_2.0.0.0_x64__7ftfft0yzbp2p is not DPI Aware."
+          ]
+        }
+      ]
+    }
+  ]
+}

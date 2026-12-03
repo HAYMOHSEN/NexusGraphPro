@@ -26,4 +26,4 @@ The packaged smoke test unpacks the actual MSIX with MakeAppx, launches its exec
 
 No speed, hardware accessibility or clean-install claims are inferred from these tests. The target floor is x64 Windows 10 1809. The observed environment was x64 Windows 11 build 26200, CPython 3.12.10, PySide6 6.12.1 and PyInstaller 6.22.3 with SDK 10.0.28000.0.
 
-The [3 December clean Windows test](CLEAN-WINDOWS.md) records the signed MSIX deployment attempt and the guest WACK installer result.
+On 4 December the signed MSIX installed, launched from Start and indexed the sample library under a standard account on licensed Windows 11. The final elevated WACK run returned WARNING, with one optional blocked-executables failure and one high-DPI warning. [Clean Windows evidence](CLEAN-WINDOWS.md)
