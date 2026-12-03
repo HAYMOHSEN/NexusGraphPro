@@ -1,6 +1,10 @@
 # Clean Windows validation
 
-## 4 December 2026 result
+## Rebuilt DPI candidate
+
+The signed x64 candidate has SHA-256 `5f780a3b92a117b5080987af632177263551d6c23297b0ceaf7e96845cdc8a80` and signer thumbprint `3D98C66C44F9AF00D9CA36C6170120BED85635AA`. Version 2.0.0.0 and the application identity were retained. The executable manifest in the MSIX declares PerMonitorV2 and the true/pm fallback. The rebuilt payload passed its two-launch smoke test on the development PC. The elevated VM run is pending. [Investigation of the original 37 findings](BLOCKED-EXECUTABLES.md)
+
+## Original candidate on 4 December 2026
 
 **The signed MSIX installed and launched as a standard user. The final elevated Windows App Certification Kit (WACK) report returned WARNING.** It recorded 22 passes, one optional failure and one warning across 24 checks. No required check failed. Partner Center certification is still pending.
 
