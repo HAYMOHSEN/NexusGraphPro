@@ -1,0 +1,1 @@
+Restored Arabic sample filenames, protected existing sample edits and report files, and improved navigation in smaller windows.

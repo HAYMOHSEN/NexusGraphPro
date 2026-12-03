@@ -1,0 +1,5 @@
+PASS 347 application files are byte-identical across all three artifacts.
+PASS matching block map, manifest, resource index, and package assets in signed and unsigned copies.
+de34554c1648674a51eb118a7bd4fd523d47c7f8c02c67b3f5a830acb8bcaddd NexusGraphPro_2.0.0.0_x64.msix
+59691637b7c6130d90214230a599f901cd0e0ac4706664e23b99f2d6b670c9d7 NexusGraphPro_2.0.0.0_x64_sideload.msix
+04e753312d2326b85008ea689b0eb1e685bc2e691adb75a995d79fe79f5d7eff NexusGraphPro-2.0.0-portable-x64.zip

@@ -1,0 +1,4 @@
+MSIX SHA256 de34554c1648674a51eb118a7bd4fd523d47c7f8c02c67b3f5a830acb8bcaddd
+PASS launch 1, seven indexed formats, second instance and normal quit
+PASS launch 2, seven indexed formats, second instance and normal quit
+PASS source documents preserved across restart

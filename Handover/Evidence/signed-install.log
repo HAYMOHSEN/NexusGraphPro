@@ -1,0 +1,6 @@
+Deployment failed with HRESULT: 0x800B0109, A certificate chain processed, but terminated in a root certificate which is not trusted by the trust provider.
+
+error 0x800B0109: The root certificate of the signature in the app package or bundle must be trusted.
+
+NOTE: For additional information, look for [ActivityId] 7d2fa4ad-7281-0004-207d-ce888172dd01 in the Event Log or use the command line Get-AppPackageLog -ActivityID 7d2fa4ad-7281-0004-207d-ce888172dd01
+

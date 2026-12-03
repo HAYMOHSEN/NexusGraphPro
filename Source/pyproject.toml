@@ -1,0 +1,11 @@
+[project]
+name = "nexusgraph-pro"
+version = "2.0.0"
+description = "Private document search, knowledge map and contradiction radar for Windows"
+requires-python = ">=3.11"
+authors = [{ name = "Jotech" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-p no:cacheprovider"

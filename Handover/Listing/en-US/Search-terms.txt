@@ -1,0 +1,7 @@
+document search
+contradiction checker
+knowledge graph
+offline file search
+Arabic search
+fact checker
+report consistency

@@ -1,0 +1,5 @@
+Search local project documents in English and Arabic
+Compare draft figures and review source passages side by side
+Export radar findings as HTML, Markdown or CSV
+Explore shared topics on the Knowledge Map and export it as PNG
+Filter repeated measurements and export them as CSV

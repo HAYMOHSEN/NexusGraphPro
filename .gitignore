@@ -1,0 +1,16 @@
+Build/
+Release/
+Package/
+Baseline/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pfx
+*.p12
+*.key
+.env
+*.msix
+Handover/Portable/
+Handover/Local-test/
+Handover/NexusGraphPro-source.zip
