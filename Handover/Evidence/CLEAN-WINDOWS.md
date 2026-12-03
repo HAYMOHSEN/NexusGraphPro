@@ -2,7 +2,7 @@
 
 ## Rebuilt DPI candidate
 
-The signed x64 candidate has SHA-256 `5f780a3b92a117b5080987af632177263551d6c23297b0ceaf7e96845cdc8a80` and signer thumbprint `3D98C66C44F9AF00D9CA36C6170120BED85635AA`. Version 2.0.0.0 and the application identity were retained. The executable manifest in the MSIX declares PerMonitorV2 and the true/pm fallback. The rebuilt payload passed its two-launch smoke test on the development PC. The elevated VM run is pending. [Investigation of the original 37 findings](BLOCKED-EXECUTABLES.md)
+The signed x64 candidate has SHA-256 `5f780a3b92a117b5080987af632177263551d6c23297b0ceaf7e96845cdc8a80` and signer thumbprint `3D98C66C44F9AF00D9CA36C6170120BED85635AA`. Version 2.0.0.0 and the application identity were retained. The executable manifest in the MSIX declares PerMonitorV2 and the true/pm fallback. On both launches of the unpacked signed payload, Windows reported a PerMonitorV2 awareness context for the visible main window (GetWindowDpiAwarenessContext and AreDpiAwarenessContextsEqual). GetDpiForWindow returned 120 DPI (125%). The app indexed all seven sample formats and exited normally on both runs. This measures one display. [Runtime log](runtime-dpi.log) The elevated VM run is pending. [Investigation of the original 37 findings](BLOCKED-EXECUTABLES.md)
 
 ## Original candidate on 4 December 2026
 
