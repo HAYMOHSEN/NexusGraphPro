@@ -19,3 +19,9 @@ The offline Windows App Certification Kit 10.1.28000.2957 Native Components MSI 
 Use a clean, valid Windows installation with an enabled administrator to import the supplied public certificate into LocalMachine/TrustedPeople. Install and launch the exact signed package from a standard account, complete the acceptance checks, then run WACK in an elevated interactive session and review its XML. The current results establish neither a certification pass nor a package certification failure. [Acceptance procedure](../BUILD-AND-TEST.md)
 
 The owner still needs to confirm a reachable public privacy URL and support contact, review third-party notices and corresponding-source delivery, and complete the reserved display name, version availability and commercial settings in Partner Center. The declared Windows 10 1809 minimum, Narrator, and upgrade from a prior release where applicable remain outside the verified coverage.
+
+## Fresh Microsoft evaluation retry
+
+A separate Windows 11 Enterprise Evaluation x64 guest reached interactive first-run setup on 3 December 2026. The successful installation used a blank 80 GiB virtual disk, UEFI Secure Boot and a virtual TPM 2.0. Windows Setup reported build 26300.9457 on this media. On the successful disk, both Post SysPrep and WinDeploy returned success and Windows displayed its region selector after the requested reboot. The first installation attempt on a different blank disk stopped during first boot.
+
+Windows account setup and activation are pending. Guest administrator access, certificate import, standard-user signed installation and launch, and elevated WACK all await verification. No new certification XML exists. The signed MSIX was rehashed on the host and matches the digest above. Release binaries remain local.
