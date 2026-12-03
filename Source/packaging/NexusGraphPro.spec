@@ -99,6 +99,7 @@ exe = EXE(
     strip=False,
     upx=False,  # UPX-packed binaries trigger antivirus false positives and Store certification issues
     console=False,
+    manifest=os.path.join(SPECPATH, "NexusGraphPro.exe.manifest") if IS_WIN else None,
     disable_windowed_traceback=False,
     icon=ICON if IS_WIN and os.path.exists(ICON) else None,
     version=VERSION_FILE if IS_WIN and os.path.exists(VERSION_FILE) else None,

@@ -1,0 +1,6 @@
+MSIX SHA256 5f780a3b92a117b5080987af632177263551d6c23297b0ceaf7e96845cdc8a80
+PASS live window PerMonitorV2, effective DPI 120
+PASS launch 1, seven indexed formats, second instance and normal quit
+PASS live window PerMonitorV2, effective DPI 120
+PASS launch 2, seven indexed formats, second instance and normal quit
+PASS source documents preserved across restart
